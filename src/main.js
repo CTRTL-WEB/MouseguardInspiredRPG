@@ -149,7 +149,7 @@ class ForestScene extends Phaser.Scene {
         this.player.setDisplaySize(24, 16);
         this.player.setDepth(10);
 
-        // Collision hitbox: 12x12 pixels.
+        // Collision hitbox: 8x8 pixels.
         this.hitboxWidth = 8;
         this.hitboxHeight = 8;
     }
