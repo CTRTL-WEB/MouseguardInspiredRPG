@@ -4,13 +4,16 @@
     "expandedProjectPaths": [
     ],
     "fileStates": {
+        "": {
+            "scaleInDock": 1
+        }
     },
     "last.exportedFilePath": "/home/CTRTL/Skole/Web/mouse-guard-rpg/assets/maps",
     "last.imagePath": "/home/CTRTL/Skole/Web/mouse-guard-rpg/assets/sprites",
     "map.fixedSize": false,
     "map.height": 1,
     "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
-    "map.lastUsedFormat": "tmx",
+    "map.lastUsedFormat": "json",
     "map.tileHeight": 16,
     "map.tileWidth": 16,
     "map.width": 16,

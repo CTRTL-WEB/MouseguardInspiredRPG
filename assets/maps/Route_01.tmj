@@ -1,4 +1,11 @@
 { "compressionlevel":-1,
+ "editorsettings":
+    {
+     "export":
+        {
+         "format":"json"
+        }
+    },
  "height":1,
  "infinite":true,
  "layers":[
@@ -161,6 +168,184 @@
          "type":"tilelayer",
          "visible":true,
          "width":0,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "draworder":"topdown",
+         "id":7,
+         "name":"Collision",
+         "objects":[
+                {
+                 "height":16.25,
+                 "id":3,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":128,
+                 "x":80,
+                 "y":-16.25
+                }, 
+                {
+                 "height":15.875,
+                 "id":4,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":47.75,
+                 "x":224.125,
+                 "y":-16.125
+                }, 
+                {
+                 "height":0,
+                 "id":5,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":256.25,
+                 "y":0
+                }, 
+                {
+                 "height":272,
+                 "id":6,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":15.625,
+                 "x":256.25,
+                 "y":-0.125
+                }, 
+                {
+                 "height":15.75,
+                 "id":7,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":15,
+                 "x":256.25,
+                 "y":288.25
+                }, 
+                {
+                 "height":15.375,
+                 "id":8,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":191.75,
+                 "x":80.25,
+                 "y":304.125
+                }, 
+                {
+                 "height":256.125,
+                 "id":12,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":16.75,
+                 "x":79.375,
+                 "y":47.625
+                }, 
+                {
+                 "height":15.375,
+                 "id":13,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":81.125,
+                 "x":94.875,
+                 "y":48
+                }, 
+                {
+                 "height":32.75,
+                 "id":14,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":15.375,
+                 "x":160,
+                 "y":15.625
+                }, 
+                {
+                 "height":16.25,
+                 "id":15,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":47.5,
+                 "x":176.25,
+                 "y":15.5
+                }, 
+                {
+                 "height":31,
+                 "id":16,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":15.75,
+                 "x":80,
+                 "y":0.5
+                }, 
+                {
+                 "height":17.25,
+                 "id":18,
+                 "name":"",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"blocksFrom",
+                         "type":"string",
+                         "value":"up"
+                        }, 
+                        {
+                         "name":"type",
+                         "type":"string",
+                         "value":"one-way"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":32,
+                 "x":96,
+                 "y":15
+                }, 
+                {
+                 "height":15.75,
+                 "id":19,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":15.75,
+                 "x":128.25,
+                 "y":16.25
+                }],
+         "opacity":1,
+         "type":"objectgroup",
+         "visible":true,
          "x":0,
          "y":0
         }, 
@@ -369,28 +554,64 @@
          "x":0,
          "y":0
         }],
- "nextlayerid":7,
- "nextobjectid":1,
+ "nextlayerid":8,
+ "nextobjectid":21,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
  "tileheight":16,
  "tilesets":[
         {
+         "columns":5,
          "firstgid":1,
-         "source":"..\/sprites\/Ground_Out_1.tsx"
+         "image":"..\/sprites\/Ground-1.png",
+         "imageheight":120,
+         "imagewidth":100,
+         "margin":2,
+         "name":"Ground_Out_1",
+         "spacing":4,
+         "tilecount":30,
+         "tileheight":16,
+         "tilewidth":16
         }, 
         {
+         "columns":2,
          "firstgid":31,
-         "source":"Bushes-1.tsx"
+         "image":"..\/sprites\/Bushes-1.png",
+         "imageheight":36,
+         "imagewidth":36,
+         "margin":0,
+         "name":"Bushes-1",
+         "spacing":4,
+         "tilecount":4,
+         "tileheight":16,
+         "tilewidth":16
         }, 
         {
+         "columns":2,
          "firstgid":35,
-         "source":"..\/sprites\/Trees_1.tsx"
+         "image":"..\/sprites\/Tree-1.png",
+         "imageheight":36,
+         "imagewidth":36,
+         "margin":0,
+         "name":"Trees_1",
+         "spacing":4,
+         "tilecount":4,
+         "tileheight":16,
+         "tilewidth":16
         }, 
         {
+         "columns":1,
          "firstgid":39,
-         "source":"..\/sprites\/Trees_2.tsx"
+         "image":"..\/sprites\/Trees-2.png",
+         "imageheight":32,
+         "imagewidth":16,
+         "margin":0,
+         "name":"Trees_2",
+         "spacing":0,
+         "tilecount":1,
+         "tileheight":32,
+         "tilewidth":16
         }],
  "tilewidth":16,
  "type":"map",

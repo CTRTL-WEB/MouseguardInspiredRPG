@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="1" tilewidth="16" tileheight="16" infinite="1" nextlayerid="7" nextobjectid="1">
- <tileset firstgid="1" source="../sprites/Ground_Out_1.tsx"/>
- <tileset firstgid="31" source="Bushes-1.tsx"/>
- <tileset firstgid="35" source="../sprites/Trees_1.tsx"/>
- <tileset firstgid="39" source="../sprites/Trees_2.tsx"/>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="1" tilewidth="16" tileheight="16" infinite="1" nextlayerid="8" nextobjectid="19">
+ <editorsettings>
+  <export target="Route_01.tmj" format="json"/>
+ </editorsettings>
+ <tileset firstgid="1" name="Ground_Out_1" tilewidth="16" tileheight="16" spacing="4" margin="2" tilecount="30" columns="5">
+  <image source="../sprites/Ground-1.png" width="100" height="120"/>
+ </tileset>
+ <tileset firstgid="31" name="Bushes-1" tilewidth="16" tileheight="16" spacing="4" tilecount="4" columns="2">
+  <image source="../sprites/Bushes-1.png" width="36" height="36"/>
+ </tileset>
+ <tileset firstgid="35" name="Trees_1" tilewidth="16" tileheight="16" spacing="4" tilecount="4" columns="2">
+  <image source="../sprites/Tree-1.png" width="36" height="36"/>
+ </tileset>
+ <tileset firstgid="39" name="Trees_2" tilewidth="16" tileheight="32" tilecount="1" columns="1">
+  <image source="../sprites/Trees-2.png" width="16" height="32"/>
+ </tileset>
  <layer id="3" name="Tile Layer 2" width="16" height="1" locked="1">
   <data encoding="csv">
    <chunk x="0" y="-16" width="16" height="16">
@@ -119,13 +130,32 @@
  <layer id="1" name="Tile Layer 1" width="16" height="1" locked="1">
   <data encoding="csv"/>
  </layer>
+ <objectgroup id="7" name="Collision">
+  <object id="3" x="80" y="-16.25" width="128" height="16.25"/>
+  <object id="4" x="224.125" y="-16.125" width="47.75" height="15.875"/>
+  <object id="5" x="256.25" y="0"/>
+  <object id="6" x="256.25" y="-0.125" width="15.625" height="272"/>
+  <object id="7" x="256.25" y="288.25" width="15" height="15.75"/>
+  <object id="8" x="80.25" y="304.125" width="191.75" height="15.375"/>
+  <object id="12" x="79.375" y="47.625" width="16.75" height="256.125"/>
+  <object id="13" x="94.875" y="48" width="81.125" height="15.375"/>
+  <object id="14" x="160" y="15.625" width="15.375" height="32.75"/>
+  <object id="15" x="176.25" y="15.5" width="47.5" height="16.25"/>
+  <object id="16" x="80" y="0.5" width="15.75" height="31"/>
+  <object id="18" x="96" y="15" width="32" height="17.25">
+   <properties>
+    <property name="blocksFrom" value="down"/>
+    <property name="type" value="one-way"/>
+   </properties>
+  </object>
+ </objectgroup>
  <layer id="5" name="Foliage" width="16" height="1" locked="1">
   <data encoding="csv">
    <chunk x="0" y="0" width="16" height="16">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,0,0,0,0,32,0,0,0,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,31,31,31,31,0,0,
+0,0,0,0,0,0,0,0,0,0,31,0,0,0,0,32,
+0,0,0,0,0,0,31,31,31,31,31,0,0,0,0,0,
 0,0,0,0,0,0,0,32,0,0,33,0,32,0,0,0,
 0,0,0,0,0,0,0,0,0,0,33,33,0,0,0,0,
 0,0,0,0,0,0,0,0,0,32,0,0,0,0,0,0,
@@ -159,7 +189,7 @@
 </chunk>
   </data>
  </layer>
- <layer id="6" name="Trees" width="16" height="1" locked="1">
+ <layer id="6" name="Trees" width="16" height="1">
   <data encoding="csv">
    <chunk x="0" y="-16" width="16" height="16">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
@@ -199,7 +229,7 @@
 </chunk>
    <chunk x="0" y="0" width="16" height="16">
 0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,0,
-0,0,0,0,0,35,0,0,39,0,0,0,0,0,0,0,
+0,0,0,0,0,35,0,0,37,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,0,
