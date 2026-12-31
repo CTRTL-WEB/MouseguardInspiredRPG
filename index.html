@@ -7,6 +7,7 @@
     <title>Mouse Guard RPG</title>
 </head>
 <body>
+ <div id="background total" class="background">
     <div id="console" class="console">
      <div id="game" class="game"> </div>
      <button type="Up" class="Up">Up</button>
@@ -18,9 +19,15 @@
      <button type="Opt" class="Opt">Option</button>
      <button type="Sel" class="Sel">Select</button> 
     </div>
-
+ </div>
     <style>
-        
+      
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: wheat;
+}
 .game {
   position: fixed;
   top: 10vh;
@@ -152,6 +159,7 @@
     height: 55vw;
 
     background: linear-gradient(135deg, #3B3F42, #616A75);
+    box-shadow: 5px 5px 8px #3A3E41;
 }
 
 
